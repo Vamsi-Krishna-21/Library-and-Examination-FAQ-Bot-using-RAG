@@ -1,0 +1,151 @@
+{
+  "embedding_mode": "semantic",
+  "engine": "faiss",
+  "dimension": 384,
+  "records": [
+    {
+      "chunk_id": "LIB-01:p1:w0",
+      "source_id": "LIB-01",
+      "filename": "library_rules.txt",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "Library membership is available to all enrolled students with a valid campus identity card. Students may borrow up to 3 books at a time for 14 days. Library books may be renewed once for 7 additional days if no reservation"
+    },
+    {
+      "chunk_id": "LIB-01:p1:w30",
+      "source_id": "LIB-01",
+      "filename": "library_rules.txt",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 70,
+      "text": "be renewed once for 7 additional days if no reservation exists. Overdue books incur a fictional fine of INR 2 per book per day. Lost books must be reported to the library desk and replaced with the same edition or"
+    },
+    {
+      "chunk_id": "LIB-01:p1:w60",
+      "source_id": "LIB-01",
+      "filename": "library_rules.txt",
+      "page": 1,
+      "start_word": 60,
+      "end_word": 86,
+      "text": "the library desk and replaced with the same edition or its approved equivalent. The library is open Monday through Saturday from 9 AM to 6 PM."
+    },
+    {
+      "chunk_id": "EXAM-01:p1:w0",
+      "source_id": "EXAM-01",
+      "filename": "examination_faq.txt",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "Students need at least 75 percent attendance to be eligible for regular semester examinations. Examination hall tickets are available on the student portal 5 days before the first examination. Students must bring their hall ticket and campus identity card into"
+    },
+    {
+      "chunk_id": "EXAM-01:p1:w30",
+      "source_id": "EXAM-01",
+      "filename": "examination_faq.txt",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 70,
+      "text": "must bring their hall ticket and campus identity card into the examination hall. Revaluation applications must be submitted within 7 calendar days after results are published. Mobile phones and smart watches are not allowed in the examination hall. Supplementary examination"
+    },
+    {
+      "chunk_id": "EXAM-01:p1:w60",
+      "source_id": "EXAM-01",
+      "filename": "examination_faq.txt",
+      "page": 1,
+      "start_word": 60,
+      "end_word": 77,
+      "text": "watches are not allowed in the examination hall. Supplementary examination registration opens after the official results notice."
+    },
+    {
+      "chunk_id": "SVC-01:p1:w0",
+      "source_id": "SVC-01",
+      "filename": "student_services.txt",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "The student services desk issues bonafide certificates within 3 working days of a completed request. The campus help desk accepts student portal password reset requests with a valid campus identity card. A lost campus identity card can be replaced through"
+    },
+    {
+      "chunk_id": "SVC-01:p1:w30",
+      "source_id": "SVC-01",
+      "filename": "student_services.txt",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 70,
+      "text": "card. A lost campus identity card can be replaced through student services for a fictional fee of INR 100. Students can contact the student services desk during office hours from 10 AM to 4 PM on working days. All certificate"
+    },
+    {
+      "chunk_id": "SVC-01:p1:w60",
+      "source_id": "SVC-01",
+      "filename": "student_services.txt",
+      "page": 1,
+      "start_word": 60,
+      "end_word": 79,
+      "text": "10 AM to 4 PM on working days. All certificate requests must include the student registration number and purpose."
+    },
+    {
+      "chunk_id": "LIB-02:p1:w0",
+      "source_id": "LIB-02",
+      "filename": "library_resources.txt",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "Students can reserve an unavailable library book through the library catalogue. Reserved books are held for 2 working days after notification. Reference books are for use inside the library and cannot be borrowed. Digital journals can be accessed using the"
+    },
+    {
+      "chunk_id": "LIB-02:p1:w30",
+      "source_id": "LIB-02",
+      "filename": "library_resources.txt",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 70,
+      "text": "cannot be borrowed. Digital journals can be accessed using the campus network or the library login. Group study rooms may be booked for up to 2 hours per session. Students should return issued books at the circulation desk before the"
+    },
+    {
+      "chunk_id": "LIB-02:p1:w60",
+      "source_id": "LIB-02",
+      "filename": "library_resources.txt",
+      "page": 1,
+      "start_word": 60,
+      "end_word": 72,
+      "text": "should return issued books at the circulation desk before the due date."
+    },
+    {
+      "chunk_id": "HB-01:p1:w0",
+      "source_id": "HB-01",
+      "filename": "student_handbook.pdf",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "Students may take up to 5 days of personal leave per semester with prior approval. Personal leave requests must be submitted at least 2 working days before the planned absence. Medical leave longer than 2 consecutive days requires a medical"
+    },
+    {
+      "chunk_id": "HB-01:p1:w30",
+      "source_id": "HB-01",
+      "filename": "student_handbook.pdf",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 53,
+      "text": "Medical leave longer than 2 consecutive days requires a medical certificate. Emergency leave requests must be reported to the department within 24 hours."
+    },
+    {
+      "chunk_id": "HB-01:p2:w0",
+      "source_id": "HB-01",
+      "filename": "student_handbook.pdf",
+      "page": 2,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "Students who miss an examination due to approved medical leave may apply for a makeup examination within 3 working days. Approved leave does not automatically waive examination attendance requirements. Academic support appointments may be requested through the department coordinator. The"
+    },
+    {
+      "chunk_id": "HB-01:p2:w30",
+      "source_id": "HB-01",
+      "filename": "student_handbook.pdf",
+      "page": 2,
+      "start_word": 30,
+      "end_word": 50,
+      "text": "support appointments may be requested through the department coordinator. The department responds to academic support requests within 2 working days."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {"id":"Q01","question":"What is the number of books students may borrow at a time?","contains":"3 books","source":"LIB-01","page":1},
+  {"id":"Q02","question":"How much is the overdue books fine per day?","contains":"INR 2","source":"LIB-01","page":1},
+  {"id":"Q03","question":"What attendance percentage is required for regular semester examinations?","contains":"75 percent","source":"EXAM-01","page":1},
+  {"id":"Q04","question":"What is the deadline for revaluation applications after results?","contains":"7 calendar days","source":"EXAM-01","page":1},
+  {"id":"Q05","question":"How long does student services take to issue bonafide certificates?","contains":"3 working days","source":"SVC-01","page":1},
+  {"id":"Q06","question":"What is the replacement fee for a lost campus identity card?","contains":"INR 100","source":"SVC-01","page":1},
+  {"id":"Q07","question":"How long are reserved books held after notification?","contains":"2 working days","source":"LIB-02","page":1},
+  {"id":"Q08","question":"What is the group study room booking duration?","contains":"2 hours","source":"LIB-02","page":1},
+  {"id":"Q09","question":"When is a medical certificate required for medical leave?","contains":"2 consecutive days","source":"HB-01","page":1},
+  {"id":"Q10","question":"When must emergency leave be reported to the department?","contains":"24 hours","source":"HB-01","page":1},
+  {"id":"Q11","question":"What is the application deadline for a makeup examination after approved medical leave?","contains":"3 working days","source":"HB-01","page":2},
+  {"id":"Q12","question":"How long before an academic support request receives a response?","contains":"2 working days","source":"HB-01","page":2},
+  {"id":"Q13","question":"What is the capital of Brazil?","abstain":true},
+  {"id":"Q14","question":"  ","empty":true}
+]

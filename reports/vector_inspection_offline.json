@@ -1,0 +1,37 @@
+{
+  "mode": "offline",
+  "engine": "faiss",
+  "query": "How can students reserve group study rooms?",
+  "records": [
+    {
+      "score": 0.26490646600723267,
+      "chunk_id": "DEMO-01:p1:w60",
+      "source_id": "DEMO-01",
+      "filename": "chunking_demo.txt",
+      "page": 1,
+      "start_word": 60,
+      "end_word": 100,
+      "text": "Before leaving the building everyone must return borrowed reading materials. Group study rooms support collaborative learning and require advance reservations. Students should keep shared spaces tidy and respect other readers. Library feedback helps staff improve services for all campus users."
+    },
+    {
+      "score": 0.12803688645362854,
+      "chunk_id": "DEMO-01:p1:w0",
+      "source_id": "DEMO-01",
+      "filename": "chunking_demo.txt",
+      "page": 1,
+      "start_word": 0,
+      "end_word": 40,
+      "text": "The campus library welcomes students who want quiet study spaces. Readers may consult reference books inside the designated reading area. Borrowers should check the due date printed on each receipt. Overdue books may prevent additional borrowing until students settle fines;"
+    },
+    {
+      "score": 0.1259881556034088,
+      "chunk_id": "DEMO-01:p1:w30",
+      "source_id": "DEMO-01",
+      "filename": "chunking_demo.txt",
+      "page": 1,
+      "start_word": 30,
+      "end_word": 70,
+      "text": "Overdue books may prevent additional borrowing until students settle fines; students seeking journals can use computers near the information desk. Staff members explain catalogue searches during regular library opening hours. Before leaving the building everyone must return borrowed reading materials."
+    }
+  ]
+}

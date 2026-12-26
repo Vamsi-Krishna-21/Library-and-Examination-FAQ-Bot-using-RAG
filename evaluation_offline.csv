@@ -1,0 +1,22 @@
+test_id,scenario,expected,actual,status,embedding,engine
+I01,All registered documents extracted,5 successful,"['extracted', 'extracted', 'extracted', 'extracted', 'extracted']",PASS,offline,faiss
+P01,PDF page 1 extraction,All source policy sentences present,No missing policy sentences,PASS,offline,faiss
+P02,PDF page 2 extraction,All source policy sentences present,No missing policy sentences,PASS,offline,faiss
+P03,PDF page count,2,2,PASS,offline,faiss
+C01,100-word sliding windows,"Offsets [0, 30, 60]; sizes [40, 40, 40]","[0, 30, 60]; [40, 40, 40]",PASS,offline,faiss
+C02,Adjacent 10-word overlaps,"[True, True]","[True, True]",PASS,offline,faiss
+V01,Demo vector metadata,3 records; DEMO-01 page 1; 3 vector rows,"3 hits; ['DEMO-01:p1:w60', 'DEMO-01:p1:w0', 'DEMO-01:p1:w30']; (3, 4096)",PASS,offline,faiss
+Q01,What is the number of books students may borrow at a time?,"3 books [LIB-01, p. 1]","Students may borrow up to 3 books at a time for 14 days. [LIB-01, p. 1]",PASS,offline,faiss
+Q02,How much is the overdue books fine per day?,"INR 2 [LIB-01, p. 1]","Overdue books incur a fictional fine of INR 2 per book per day. [LIB-01, p. 1]",PASS,offline,faiss
+Q03,What attendance percentage is required for regular semester examinations?,"75 percent [EXAM-01, p. 1]","Students need at least 75 percent attendance to be eligible for regular semester examinations. [EXAM-01, p. 1]",PASS,offline,faiss
+Q04,What is the deadline for revaluation applications after results?,"7 calendar days [EXAM-01, p. 1]","Revaluation applications must be submitted within 7 calendar days after results are published. [EXAM-01, p. 1]",PASS,offline,faiss
+Q05,How long does student services take to issue bonafide certificates?,"3 working days [SVC-01, p. 1]","The student services desk issues bonafide certificates within 3 working days of a completed request. [SVC-01, p. 1]",PASS,offline,faiss
+Q06,What is the replacement fee for a lost campus identity card?,"INR 100 [SVC-01, p. 1]","A lost campus identity card can be replaced through student services for a fictional fee of INR 100. [SVC-01, p. 1]",PASS,offline,faiss
+Q07,How long are reserved books held after notification?,"2 working days [LIB-02, p. 1]","Reserved books are held for 2 working days after notification. [LIB-02, p. 1]",PASS,offline,faiss
+Q08,What is the group study room booking duration?,"2 hours [LIB-02, p. 1]","Group study rooms may be booked for up to 2 hours per session. [LIB-02, p. 1]",PASS,offline,faiss
+Q09,When is a medical certificate required for medical leave?,"2 consecutive days [HB-01, p. 1]","Medical leave longer than 2 consecutive days requires a medical certificate. [HB-01, p. 1]",PASS,offline,faiss
+Q10,When must emergency leave be reported to the department?,"24 hours [HB-01, p. 1]","Emergency leave requests must be reported to the department within 24 hours. [HB-01, p. 1]",PASS,offline,faiss
+Q11,What is the application deadline for a makeup examination after approved medical leave?,"3 working days [HB-01, p. 2]","Students who miss an examination due to approved medical leave may apply for a makeup examination within 3 working days. [HB-01, p. 2]",PASS,offline,faiss
+Q12,How long before an academic support request receives a response?,"2 working days [HB-01, p. 2]","The department responds to academic support requests within 2 working days. [HB-01, p. 2]",PASS,offline,faiss
+Q13,What is the capital of Brazil?,Abstention with no citations,I could not find enough information in the fictional knowledge base.,PASS,offline,faiss
+Q14,  ,Input validation,Please enter a question.,PASS,offline,faiss

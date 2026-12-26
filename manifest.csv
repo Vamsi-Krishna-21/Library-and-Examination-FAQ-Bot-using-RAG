@@ -1,0 +1,6 @@
+filename,source_id,publication_date,allowed_audience,extraction_status,pages,chunks
+library_rules.txt,LIB-01,2026-01-15,Fictional enrolled students,extracted,1,3
+examination_faq.txt,EXAM-01,2026-01-15,Fictional enrolled students,extracted,1,3
+student_services.txt,SVC-01,2026-01-15,Fictional enrolled students,extracted,1,3
+library_resources.txt,LIB-02,2026-01-15,Fictional enrolled students,extracted,1,3
+student_handbook.pdf,HB-01,2026-01-15,Fictional enrolled students,extracted,2,4

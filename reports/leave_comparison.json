@@ -1,0 +1,69 @@
+{
+  "mode": "semantic",
+  "engine": "faiss",
+  "general_answer": "In general, institutions may require prior approval for planned leave, documentation for medical leave, and prompt reporting of emergencies. Exact limits and deadlines vary by institution.",
+  "grounded_answer": {
+    "answer": "Students may take up to 5 days of personal leave per semester with prior approval. [HB-01, p. 1]",
+    "sources": [
+      {
+        "source_id": "HB-01",
+        "filename": "student_handbook.pdf",
+        "page": 1,
+        "evidence": "Students may take up to 5 days of personal leave per semester with prior approval."
+      }
+    ],
+    "retrieved": [
+      {
+        "score": 0.7730069160461426,
+        "chunk_id": "HB-01:p1:w0",
+        "source_id": "HB-01",
+        "filename": "student_handbook.pdf",
+        "page": 1,
+        "start_word": 0,
+        "end_word": 40,
+        "text": "Students may take up to 5 days of personal leave per semester with prior approval. Personal leave requests must be submitted at least 2 working days before the planned absence. Medical leave longer than 2 consecutive days requires a medical"
+      },
+      {
+        "score": 0.45576784014701843,
+        "chunk_id": "HB-01:p2:w0",
+        "source_id": "HB-01",
+        "filename": "student_handbook.pdf",
+        "page": 2,
+        "start_word": 0,
+        "end_word": 40,
+        "text": "Students who miss an examination due to approved medical leave may apply for a makeup examination within 3 working days. Approved leave does not automatically waive examination attendance requirements. Academic support appointments may be requested through the department coordinator. The"
+      },
+      {
+        "score": 0.4292760491371155,
+        "chunk_id": "HB-01:p1:w30",
+        "source_id": "HB-01",
+        "filename": "student_handbook.pdf",
+        "page": 1,
+        "start_word": 30,
+        "end_word": 53,
+        "text": "Medical leave longer than 2 consecutive days requires a medical certificate. Emergency leave requests must be reported to the department within 24 hours."
+      },
+      {
+        "score": 0.4195175766944885,
+        "chunk_id": "SVC-01:p1:w60",
+        "source_id": "SVC-01",
+        "filename": "student_services.txt",
+        "page": 1,
+        "start_word": 60,
+        "end_word": 79,
+        "text": "10 AM to 4 PM on working days. All certificate requests must include the student registration number and purpose."
+      },
+      {
+        "score": 0.41207924485206604,
+        "chunk_id": "LIB-01:p1:w0",
+        "source_id": "LIB-01",
+        "filename": "library_rules.txt",
+        "page": 1,
+        "start_word": 0,
+        "end_word": 40,
+        "text": "Library membership is available to all enrolled students with a valid campus identity card. Students may borrow up to 3 books at a time for 14 days. Library books may be renewed once for 7 additional days if no reservation"
+      }
+    ],
+    "mode": "extractive"
+  }
+}
